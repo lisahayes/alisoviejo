@@ -4,8 +4,8 @@
   "description": "Leak detection and repair in Aliso Viejo, CA. Call (949) 325-3122.",
   "start_url": "/",
   "display": "browser",
-  "background_color": "#2B4509",
-  "theme_color": "#3F6212",
+  "background_color": "#F6F4EE",
+  "theme_color": "#14345C",
   "icons": [
     {
       "src": "/android-chrome-192x192.png",
