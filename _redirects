@@ -1,1 +1,19 @@
-# No redirects needed. Clean URLs are served natively by Cloudflare Pages.
+# Specific retained equivalents only; unmatched retired paths use the static 404 page.
+/blog/pool-autofill-hiding-leak/ /services/pool-leak-detection-repair/ 301
+/blog/pool-bucket-test-aliso-viejo/ /pool-leak-bucket-test/ 301
+/blog/read-mnwd-water-bill-hidden-leak/ /blog/mnwd-meter-test-aliso-viejo/ 301
+/blog/slab-leak-hillside-pad-vs-flat-lot/ /services/slab-leak-detection-repair/ 301
+/blog/slab-leak-repair-options-spot-reroute-repipe/ /services/slab-leak-detection-repair/ 301
+/blog/wet-spot-floor-not-above-broken-pipe/ /services/residential-leak-detection/ 301
+/locations/aliso-viejo-92656/ / 301
+/services/acoustic-leak-detection/ /services/residential-leak-detection/ 301
+/services/electronic-leak-detection/ /services/residential-leak-detection/ 301
+/services/high-water-bill-leak-detection/ /blog/mnwd-meter-test-aliso-viejo/ 301
+/services/irrigation-leak-repair/ /services/sprinkler-system-leak-repair/ 301
+/services/non-invasive-leak-detection/ /services/residential-leak-detection/ 301
+/services/pinpoint-leak-detection/ /services/residential-leak-detection/ 301
+/services/pipe-leak-repair/ /services/residential-leak-detection/ 301
+/services/plumbing-leak-detection-repair/ /services/residential-leak-detection/ 301
+/services/shower-leak-repair/ /services/shower-pan-leak-repair/ 301
+/services/thermal-imaging-leak-detection/ /services/residential-leak-detection/ 301
+/services/underground-leak-detection/ /services/water-line-leak-repair/ 301
